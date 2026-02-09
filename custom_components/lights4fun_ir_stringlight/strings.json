@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Lights4fun IR String Light",
+        "description": "Select the text entity used to send IR codes.",
+        "data": {
+          "name": "Name",
+          "ir_text_entity_id": "IR text entity"
+        }
+      }
+    },
+    "error": {
+      "invalid_text_entity": "Entity ID must start with text."
+    },
+    "abort": {
+      "already_configured": "This text entity is already configured."
+    }
+  }
+}

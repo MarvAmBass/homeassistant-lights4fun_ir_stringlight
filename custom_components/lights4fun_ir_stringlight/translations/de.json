@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Lights4fun IR Lichterkette",
+        "description": "Waehle die Text-Entitaet aus, ueber die IR-Codes gesendet werden.",
+        "data": {
+          "name": "Name",
+          "ir_text_entity_id": "IR Text-Entitaet"
+        }
+      }
+    },
+    "error": {
+      "invalid_text_entity": "Die Entitaets-ID muss mit text. beginnen."
+    },
+    "abort": {
+      "already_configured": "Diese Text-Entitaet ist bereits konfiguriert."
+    }
+  }
+}
